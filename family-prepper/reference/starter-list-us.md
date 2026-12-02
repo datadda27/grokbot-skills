@@ -1,6 +1,6 @@
 # Two-week starter list (US)
 
-Version: Prepper v1.3.2 (2026-11-18)
+Version: Prepper v1.3.4 (2026-12-02)
 
 A preloaded list for quick-add. The owner says "add the starter list" or ticks lines from it, and the bot scales it to the household with the calculator in `us.md`, then to the prep level. Basics sees about 3 days (roughly a quarter of the 14-day amounts), one small buy, not this whole table. Steady uses the 14-day amounts, still one step at a time. Serious and All in may look further (a month, then a deep pantry of foods they already eat), still one step, never a dump of the table. Water and the kit items come from Ready.gov and the Red Cross. Food amounts are planning examples, not official figures; say so when you show them, and swap in foods the family already eats.
 
@@ -38,6 +38,8 @@ Rule of thumb for food: buy a little extra of what you already eat each week, pu
 | Copies of key documents in a waterproof bag or saved securely online | 1 set | Ready.gov Financial Preparedness |
 | Appliance thermometers for fridge and freezer | 2 | FoodSafety.gov (40°F rule) |
 | Cooler and ice packs | 1 | Ready.gov Power Outages |
+
+The fire extinguisher row is the item to have (Ready.gov Kit). How an adult decides, and how they use it, is separate: six questions, then PASS, kept near an exit. That is the `fire-extinguisher` level step (Basics and up, USFA and NFPA), written out in `reference/us.md`. It is not scored.
 
 ## Add when it applies
 - Infant: formula, bottles, diapers, wipes, rash cream for 14 days. (Ready.gov Kit)

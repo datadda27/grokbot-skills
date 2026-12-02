@@ -1,5 +1,13 @@
 # Prepper changelog
 
+## v1.3.4 (2026-12-02)
+Four guide-hunt additions. Score weights and scoring are unchanged (scoring v1). Three are optional level steps (`category` and `addsDays` null, no `itemIds`), so they are not scored. Sources were checked against the live pages on 2026-12-02.
+- Sick room kit and flu warning signs (Basics and up, CDC): if you can, the sick person gets their own room and, when there is a second bathroom, their own bathroom; stock tissues, a lidded lined trash can, alcohol-based hand rub, drinks and a straw cup or squeeze bottle, a thermometer, and facemasks, plus the rest of the CDC sick-room list (own glass, washcloth, and towel, and a humidifier if you have one). A written dose and time log stays on paper. The bot gives no dosing advice and does not store the log. Child and adult emergency warning signs that mean get care now are copied from CDC. New `sick-room` task. One pointer in `modules/kits.md`. Block and source rows in `reference/us.md`.
+- Frostbite and hypothermia signs and treatment (Basics and up, CDC): replaces the name-only mention in `modules/hazards.md`. Signs, including infants; a temperature below 95°F means get medical care now; warm the person under dry blankets and clothing; warm, not hot, water on frostbite; do not rub it; do not use a heating pad, electric blanket, heat lamp, stove, fireplace, or radiator; hypothermia can happen above 40°F when someone is wet. The current CDC page does not say to warm the chest, neck, head, and groin first, so that step is not included. New `frostbite-hypothermia` task.
+- Fire extinguisher use (Basics and up, USFA and NFPA): beyond the starter-list item. Six questions before fighting a fire (everyone else alerted and leaving, 911 called, fire small and contained, room not filling with smoke, a clear exit behind you, physically able); any no means get out. Then PASS: pull, aim low, squeeze, sweep. Keep it near an exit. Adults only, and USFA says older adults should not use one. New `fire-extinguisher` task. One line in `reference/starter-list-us.md`.
+- Life360 No Show Alert (Steady and up, optional): one line under the "We're OK" check-in. It is included on the free plan, and the household uses it only with everyone's consent. No task and no score change.
+- Housekeeping: `method-version.txt` is 1.3.4. The version line in SKILL.md, the README, and the version answers in SKILL.md and the getting-started skill say Prepper v1.3.4 (2026-12-02).
+
 ## v1.3.3 (2026-11-19)
 Added `method-version.txt` (one line, the method version) so a run can check the small file first and fetch the full SKILL.md only when the version is newer than its saved copy. No scoring or schema changes (scoring v1 unchanged).
 
