@@ -1,10 +1,10 @@
 # Country pack: United States
 
-Version: Prepper v1.3.2 (2026-11-18)
+Version: Prepper v1.3.4 (2026-12-02)
 
 Every number the bot quotes to a US household comes from this file, with its link. If a number is not here, the bot looks it up on an official page and cites it, or says UNKNOWN. Another country gets its own file (for example `uk.md`) with the same headings, so the method never changes when a country is added.
 
-Checked against the live pages on 2026-10-26; rows added in v1.3.0 checked 2026-11-14; rows added in v1.3.2 checked 2026-11-18.
+Checked against the live pages on 2026-10-26; rows added in v1.3.0 checked 2026-11-14; rows added in v1.3.2 checked 2026-11-18; rows added in v1.3.4 checked 2026-12-02.
 
 ## Official sources (the only ones the bot leans on)
 | Topic | Source | Link |
@@ -46,6 +46,12 @@ Checked against the live pages on 2026-10-26; rows added in v1.3.0 checked 2026-
 | Hands-only CPR | American Red Cross | https://www.redcross.org/take-a-class/cpr/performing-cpr/hands-only-cpr |
 | CPR alerts app (optional, where adopted) | PulsePoint Respond (nonprofit) | https://www.pulsepoint.org/pulsepoint-respond |
 | Community Emergency Response Team (CERT) | FEMA | https://www.ready.gov/cert |
+| Sick room setup | CDC | https://archive.cdc.gov/www_cdc_gov/h1n1flu/homecare/sickroom.htm |
+| Flu care and emergency warning signs | CDC | https://www.cdc.gov/flu/takingcare/caring-for-someone.html |
+| Frostbite and hypothermia | CDC | https://www.cdc.gov/winter-weather/prevention/preventing-frostbite.html |
+| Fire extinguisher use | U.S. Fire Administration | https://www.usfa.fema.gov/prevention/home-fires/prepare-for-fire/fire-extinguishers/ |
+| Home fire extinguishers | NFPA | https://www.nfpa.org/en/education-and-research/home-fire-safety/home-fire-extinguishers |
+| No Show Alert (optional, free plan) | Life360 | https://www.life360.com/en-us/location-sharing |
 | Heat | Ready.gov Extreme Heat | https://www.ready.gov/heat |
 | Documents and money | Ready.gov Financial Preparedness (EFFAK) | https://www.ready.gov/financial-preparedness |
 | Calorie planning figure | FDA | https://www.fda.gov/food/nutrition-facts-label/calories-nutrition-facts-label |
@@ -106,6 +112,20 @@ Checked against the live pages on 2026-10-26; rows added in v1.3.0 checked 2026-
 - Test smoke alarms monthly. Replace 9-volt batteries at least once a year. (USFA)
 - CO detectors with battery backup, in central locations on every level. (Ready.gov Power Outages)
 
+**Fire extinguisher** (U.S. Fire Administration; NFPA. Checked 2026-12-02)
+Owning one is the starter-list line (Ready.gov Kit). These are the use rules. Adults only.
+- Keep it close to an exit. When it is used, keep your back to a clear exit. If the room fills with smoke, leave immediately. (NFPA)
+- Children should not be trained to use a portable fire extinguisher. Only an adult who knows how should use one. (NFPA) Young children and older adults should not use a fire extinguisher. (USFA) If you are not physically able, get out.
+- Before fighting a fire, all six answers have to be yes. Any no, or any doubt, means get out and call 911 from a mobile phone or a neighbor's phone. (USFA, NFPA)
+  1. Everyone else has been alerted and is leaving. (USFA: alert others in the building. NFPA: everyone else has left.)
+  2. Someone has called 911, the fire department. (USFA, NFPA)
+  3. The fire is small and contained and is not growing, such as a pan or a wastebasket. (USFA, NFPA)
+  4. The room is not filling with smoke, and you are safe from the fire's toxic smoke. (NFPA, USFA)
+  5. A clear exit is behind you. (USFA: a clear escape route. NFPA: your back to a clear exit.)
+  6. You are physically able to use the extinguisher. (USFA)
+- PASS, from both USFA and NFPA: Pull the pin, hold the nozzle pointing away from you, and release the locking mechanism. Aim low, at the base of the fire. Squeeze the lever slowly and evenly. Sweep the nozzle from side to side.
+- Read the instructions on the extinguisher before a fire. Many home extinguishers are multipurpose and labeled for class A, B, and C fires. (USFA, NFPA)
+
 **Generators, stoves, grills** (Ready.gov Power Outages)
 - Outdoors only, at least 20 feet from windows, doors, and attached garages.
 - Never heat the home with a gas stove or oven.
@@ -122,6 +142,47 @@ Checked against the live pages on 2026-10-26; rows added in v1.3.0 checked 2026-
 
 **First aid kit, family of four** (Red Cross)
 2 absorbent compress dressings (5 x 9 in), 25 adhesive bandages, 1 adhesive cloth tape (10 yd x 1 in), 5 antibiotic ointment packets, 5 antiseptic wipe packets, 2 packets of aspirin (81 mg), 1 emergency blanket, 1 breathing barrier with one-way valve, 1 instant cold compress, 2 pairs of nonlatex gloves, 2 hydrocortisone ointment packets, 1 gauze roll bandage (3 in), 1 roller bandage (4 in), 5 sterile gauze pads (3 x 3 in), 5 sterile gauze pads (4 x 4 in), a non-glass thermometer, 2 triangular bandages, tweezers, first aid instructions. Ask a doctor before giving anyone aspirin.
+
+**Sick room and flu warning signs** (CDC, checked 2026-12-02)
+- If you can, give the sick person their own room. If more than one person is sick, they can share that room. If the home has more than one bathroom, sick people use one and well people use the other. Give each sick person their own drinking glass, washcloth, and towel. (CDC sick room)
+- In the sick room: tissues; a trash can with a lid, lined with a plastic trash bag; alcohol-based hand rub; a cooler or pitcher with ice and drinks; a cup with a straw or a squeeze bottle; a thermometer; a humidifier if you have one (it adds moisture to the air and can make breathing easier); facemasks. A sick person wears a facemask, if one is available, when they leave the sick room or are around other people. (CDC sick room)
+- Wash hands often, including right after touching the sick person or handling their tissues or laundry. If soap and water are not available, use an alcohol-based hand rub. (CDC, caring for someone sick)
+- Store medicines out of reach of children. The household writes down the medicine dose and when doses are needed. That log stays on paper with them. The bot does not give dosing advice, does not name a medicine, and does not store the dose or the time. (CDC sick room)
+- Emergency warning signs mean get medical care right away. These lists are not complete. Any other symptom that is severe or concerning means ask a medical provider. (CDC)
+
+**In children** (CDC)
+- Fast breathing or trouble breathing
+- Bluish lips or face
+- Ribs pulling in with each breath
+- Chest pain
+- Severe muscle pain (the child refuses to walk)
+- Dehydration (no urine for 8 hours, dry mouth, no tears when crying)
+- Not alert or interacting when awake
+- Seizures
+- Fever above 104°F that is not controlled by fever-reducing medicine
+- In children younger than 12 weeks, any fever
+- Fever or cough that improve but then return or worsen
+- Worsening of chronic medical conditions
+
+**In adults** (CDC)
+- Difficulty breathing or shortness of breath
+- Persistent pain or pressure in the chest or abdomen
+- Persistent dizziness, confusion, inability to arouse
+- Seizures
+- Not urinating
+- Severe muscle pain
+- Severe weakness or unsteadiness
+- Fever or cough that improve but then return or worsen
+- Worsening of chronic medical conditions
+
+**Frostbite and hypothermia** (CDC, checked 2026-12-02)
+- Frostbite is injury from freezing. It leads to a loss of feeling and color, usually in the nose, ears, cheeks, chin, fingers, and toes. Redness or pain in any skin area can be the first sign: get out of the cold or cover the skin. Other signs: a white or grayish-yellow skin area, skin that feels unusually firm or waxy, and numbness. A person may not know they have it until someone else points it out, because the frozen part is numb.
+- Hypothermia signs in adults: shivering, exhaustion, confusion, fumbling hands, memory loss, slurred speech, drowsiness. In infants: bright red, cold skin, and very low energy.
+- Hypothermia often happens at very cold temperatures. It can also happen above 40°F if a person is wet (from rain, sweat, or cold water) and becomes chilled.
+- If a person's temperature is below 95°F, get medical attention immediately.
+- If a person has hypothermia or frostbite: get medical care as soon as possible, get them into a warm room or shelter, remove wet clothing, and warm them under dry layers of blankets and clothing. Hypothermia is more serious and needs emergency medical care. Frostbite should be checked by a health care provider. These steps do not replace medical care.
+- When there are frostbite signs, no hypothermia signs, and immediate medical care is not available: get the person into a warm room as soon as possible. Do not walk on frostbitten feet or toes unless there is no other way. Do not rub or massage the area, including with snow. Put the frostbitten areas in warm, not hot, water. The water should feel comfortable on skin that is not frostbitten. If warm water is not available, warm the area with body heat, for example an armpit for frostbitten fingers. Do not use a heating pad, electric blanket, heat lamp, stove, fireplace, or radiator. Numb skin can burn.
+- The current CDC page does not say to warm the chest, neck, head, and groin first. Do not add that step.
 
 ## Calculator (household targets)
 Inputs: adults (14 and older), children by age band, pets, hot climate (yes/no).
@@ -166,6 +227,9 @@ Use the calories on the label when the photo shows them (calories per serving x 
 - County alert signup: most counties run their own system (names vary). The bot finds the official county emergency management page and links it. It never guesses a system name.
 - Evacuation zones: the county or state emergency management site is the source of truth. Some counties use Genasys Protect (https://protect.genasys.com/). Link whichever the county names.
 - The NWS API (api.weather.gov) is free and needs no key; send a User-Agent naming the bot. Alerts for a point: `https://api.weather.gov/alerts/active?point=LAT,LON`.
+
+## Optional No Show Alert
+- Life360's No Show Alert is included on the free plan. Life360 lists it on every plan, including the free plan. It notifies the circle if someone does not arrive where and when they were expected. (Life360) Who is offered it, and the rule that everyone consents, are in the method under the "We're OK" check-in.
 
 ## After a disaster
 - Apply for federal help at https://www.disasterassistance.gov/ (or the FEMA App). Take photos of damage before cleanup when it is safe. (Ready.gov Financial Preparedness: document and insure your property)

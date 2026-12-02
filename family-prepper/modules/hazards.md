@@ -1,6 +1,6 @@
 # Module: Hazard modes
 
-Version: Prepper v1.3.2 (2026-11-18). Turned on per hazard from the county's FEMA National Risk Index (NRI) ratings, never from guesses. The bot suggests modes for hazards rated Relatively High or Very High; the owner confirms.
+Version: Prepper v1.3.4 (2026-12-02). Turned on per hazard from the county's FEMA National Risk Index (NRI) ratings, never from guesses. The bot suggests modes for hazards rated Relatively High or Very High; the owner confirms.
 
 Each mode adds a short checklist to the Page, a seasonal reminder, and the "Do now" lines the threat watch uses when that hazard's NWS watch or warning arrives. All steps are from the linked Ready.gov page.
 
@@ -57,6 +57,11 @@ Do now (official alert): the steps above, with phone alerts and the weather radi
 
 ## Winter storm (https://www.ready.gov/winter-weather)
 Winter storms raise the risk of car accidents, hypothermia, frostbite, carbon monoxide poisoning, and heart attacks from overexertion. Warnings are usually issued 12 to 24 hours ahead; watches 12 to 48 hours ahead.
+Frostbite and hypothermia signs and treatment (Basics and up), from CDC (https://www.cdc.gov/winter-weather/prevention/preventing-frostbite.html). The same lines are in `reference/us.md` and in the `frostbite-hypothermia` level step. Quote these CDC lines.
+- Frostbite: redness or pain can come first, then a white or grayish-yellow skin area, skin that feels unusually firm or waxy, or numbness. The person may not feel it.
+- Hypothermia in adults: shivering, exhaustion, confusion, fumbling hands, memory loss, slurred speech, drowsiness. In infants: bright red, cold skin, and very low energy.
+- It can happen above 40°F when someone is wet from rain, sweat, or cold water. A temperature below 95°F means get medical care now.
+- Get them into a warm room, remove wet clothing, and warm them under dry blankets and clothing. For frostbite, use warm, not hot, water. Do not rub or massage it. Do not use a heating pad, electric blanket, heat lamp, stove, fireplace, or radiator. Do not walk on frostbitten feet unless there is no other way. Do not warm the chest, neck, head, and groin first: the current CDC page does not say that.
 Before:
 - Insulation, caulking, and weather stripping.
 - Pipes (American Red Cross, https://www.redcross.org/get-help/how-to-prepare-for-emergencies/types-of-emergencies/winter-storm/frozen-pipes.html): drain and shut off outdoor hose lines; on hard-freeze nights open the cabinets under sinks and let a cold tap drip; keep the thermostat the same day and night, at 55°F or higher if you are away. To thaw a pipe, use a hair dryer or a heating pad, never an open flame. When the household has not done it yet, the November 1 winter reminder puts this at the top of the task list as an offer.
