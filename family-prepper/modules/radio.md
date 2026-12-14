@@ -1,6 +1,6 @@
-# Module: Family radio track (FRS, GMRS, ham)
+# Module: Family radio track (FRS, GMRS, ham, optional Meshtastic)
 
-Version: Prepper v1.3.2 (2026-11-18). Opt-in add-on, off by default, never scored. The bot offers it only when the owner asks about radios or keeping in touch when phones are down. It never adds radio items to the score, the tiers, or the mainstream flow. Neutral: no brands or models.
+Version: Prepper v1.3.5 (2026-12-14). Opt-in add-on, off by default, never scored. The bot offers it only when the owner asks about radios or keeping in touch when phones are down. It never adds radio items to the score, the tiers, or the mainstream flow. Neutral: no brands or models.
 
 Phones and texts stay the main plan. The out-of-area check-in and the "We're OK" text (SKILL.md, Family) come first; radios are a backup for short range.
 
@@ -18,6 +18,12 @@ Links:
 - ARRL Tech Prep library: https://www.arrl.org/tech-prep-resource-library
 - HamStudy sessions: https://hamstudy.org/sessions
 - ARRL exam finder: https://www.arrl.org/find-an-amateur-radio-license-exam-session
+
+## Step 4 (optional): Meshtastic
+Serious and All in, or when the owner asks. It sits after GMRS and ham. Never scored.
+- Meshtastic is off-grid text. Small radios pass messages to each other without cell service. Phones and the out-of-area text stay the main plan. This is a backup, not a replacement.
+- Meshtastic says it can be used by people who do not have a radio license, and also by licensed ham operators (https://meshtastic.org/docs/faq/). Ham mode is a separate setting. It needs a license, and it turns encryption off. Ordinary use does not use that setting.
+- The bot does not pick a radio brand, sign anyone up, or add a radio to the score. Home page: https://meshtastic.org/
 
 ## Study plan (pulled at the owner's pace)
 - Light pace: about 8 weeks of short study sessions, each one a task on the ranked list that the owner pulls with what's next.

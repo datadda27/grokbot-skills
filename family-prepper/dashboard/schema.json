@@ -179,6 +179,13 @@
         "paperBinder": {
           "type": "boolean",
           "description": "Optional (v1.2.7). Paper go-bag binder. Default false. Off until the owner opts in."
+        },
+        "privateWell": {
+          "type": [
+            "boolean",
+            "null"
+          ],
+          "description": "Optional (v1.3.5). True only when the household says the home is on a private well. Missing, null, or false means unknown or not a private well. The well-water step is offered only when true. Not scored, and not shown on the Page."
         }
       },
       "required": [

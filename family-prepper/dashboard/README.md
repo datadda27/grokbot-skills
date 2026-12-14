@@ -39,7 +39,7 @@ One Page with three views on a switch at the top. Titles use `household.name` ("
 - Contacts and meeting places, If we have to leave (5, 15, 60 minutes), shutoffs and alerts, who does what (kids with an `ageBand` show as their `pageLabel` plus the band, "Child A, 9 to 13", unless `showName` is true), and the wallet card front and back with dashed cut lines.
 
 **Details** (with a table of contents)
-- All supplies: every category as a full-width meter; dashed means not counted yet. The optional 30-day stretch shows only here. The two-week calculator.
+- All supplies: every category as a full-width meter, except the medicines category, which still counts in the score and is not drawn. Dashed means not counted yet. The optional 30-day stretch shows only here, and it does not name medicines. The two-week calculator.
 - Plan steps, Use it first (best-by table, meal ideas, and the monthly recall check: result, items checked, next check, sources, and each match with its official link), Your area (FEMA NRI hazards, FYI, seasonal), Outage and water, Shopping, Progress (when there are 2 or more scores), Headline checks and Connections (both collapsed), and Sources.
 
 ## Optional data (older data files still build)
@@ -54,10 +54,10 @@ One Page with three views on a switch at the top. Titles use `household.name` ("
 - Score = round(100 x earned / applicable). Applicable is fixed for the household, so answering or adding anything can only raise the score.
 - Setup progress = answered points over applicable points, shown as its own bar.
 - Gap points equal the stated weights (scaled only when something is n/a) and do not shift as other answers come in.
-- Tiers: 72 hours (water, food, medicines, sanitation at 3 days or more, plus smoke, CO, alerts, and device backup done or not applicable); 2 weeks (those four at the target, other categories at least half). Two weeks is the top tier. The optional 30-day stretch (`targets.optionalTiers: ["30d"]`, set only when the owner asks) prints as a separate line with no score or tier change. There is no 90-day tier.
+- Tiers: 72 hours (water, food, medicines, sanitation at 3 days or more, plus smoke, CO, alerts, and device backup done or not applicable); 2 weeks (those four at the target, other categories at least half). Two weeks is the top tier. Medicines still count toward those tiers. The optional 30-day stretch (`targets.optionalTiers: ["30d"]`, set only when the owner asks) prints as a separate line with no score or tier change, and that line does not name medicines. There is no 90-day tier.
 
 ## Privacy
-gen.py exits 3 if any key names medicines, doses, prescriptions, firearms, ammunition, cash, safe codes, PINs, passwords, SSNs, coordinates, street addresses, or emails. Expiring items marked `private` are dropped. Medicines appear only as a days count with "details private".
+gen.py exits 3 if any key names medicines, doses, prescriptions, firearms, ammunition, cash, safe codes, PINs, passwords, SSNs, coordinates, street addresses, or emails. Expiring items marked `private` are dropped. The medicines category still counts in the score. gen.py leaves it off the Page: the supply row, the stretch line, gaps, and any expiring line in that category. The label does not matter.
 
 ## Delivery channels
 The optional `channels` list (`id`, `label`, `status` on, available, or later, `levels`, `note`) is free text by design. Adding a channel means editing the method's Delivery channels table on GitHub; this template and the schema do not change.
