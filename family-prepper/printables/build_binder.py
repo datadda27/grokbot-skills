@@ -12,7 +12,8 @@ addresses, or lines marked private. Calorie and water totals come from the
 household profile. A missing or empty store still prints a blank binder.
 Considerations: official numbers (1 gallon, bleach drops, fridge times) are
 planning figures from public guidance, not a household. No names, places,
-or counts are hardcoded.
+or counts are hardcoded. v1.3.5: the sanitation line is the two-bucket
+toilet, and the comms lines say text first and keep calls short.
 """
 import datetime
 import html
@@ -290,7 +291,7 @@ def build(store):
         "<b>Get safe.</b> Follow the hazard's official step: shelter for a tornado warning, get out for fire or a gas smell, and do not drive into flood water.",
         "<b>Check official sources before you act.</b> NWS, local emergency management, and FEMA or Ready.gov. Phone alerts and a NOAA Weather Radio are faster than this page.",
         "<b>Count heads,</b> including pets. Then decide to stay or go using Section 5. If officials order you to leave, go.",
-        "<b>Text the out-of-area check-in</b> where you are and that you are OK. Texts often get through when calls do not.",
+        "<b>Text first.</b> Text the out-of-area check-in where you are and that you are OK. If you must call, keep it short. Texts may get through when calls do not (FCC and FEMA).",
         "<b>Water.</b> %s Fill bathtubs only if an official warning is active (NWS or local emergency management). That is not a routine step." % water_line,
         "<b>Power.</b> Keep the fridge and freezer closed. Charge phones while you can. Generators stay outside, 20 feet or more from doors and windows.",
         "<b>Prescriptions.</b> Grab essential prescriptions and glasses. Keep a refill plan. No medicine names are printed here. Ask a pharmacist or doctor. Details stay on the private page.",
@@ -421,7 +422,7 @@ def _contacts_html(plan, family):
         "<table class='grid'><thead><tr><th style='width:28%%'>Person</th><th>Job in an emergency</th>"
         "<th style='width:30%%'>Phone (write in)</th></tr></thead><tbody>%s</tbody></table>"
         "<h2>Out-of-area check-in</h2>"
-        "<p>Everyone texts this one person after anything big. Local lines can jam, but a long-distance text often gets through. (Ready.gov Make a Plan)</p>"
+        "<p>Everyone texts this one person after anything big. Local lines can jam, but a long-distance text often gets through. (Ready.gov Make a Plan) Text before you call, and keep any call short. (FCC and FEMA)</p>"
         "<table class='kv'>%s%s%s</table>"
         "<h2>Meeting places</h2><table class='kv'>%s%s%s%s</table>"
         "<h2>Other people (fill in)</h2>%s"
@@ -489,6 +490,7 @@ def _comms_html(marine):
             "Weather radio on, in alert mode, during an event.",
             "If someone misses two check-ins, go to the near-home meeting place, then the out-of-neighborhood place.",
             "A short radio test once a month is enough.",
+            "Text first. If you must call, keep it short.",
         ])
     )
 
@@ -507,12 +509,12 @@ def _stay_html(plan):
         "<h2>Utility shutoffs (write the spot)</h2>"
         "<table class='grid'><thead><tr><th style='width:24%%'>Utility</th><th>Where</th></tr></thead><tbody>%s</tbody></table>"
         "<p>Shut off gas only if you smell or hear it. Once off, only the gas company turns it back on. "
-        "Never touch the electric panel while standing in water.</p>"
+        "Never touch the electric panel while standing in water. Stay away from a downed power line and call the power company. If the panel is in standing water, do not wade in to reach it. Call an electrician. (CDC)</p>"
         % body
         + "<h2>Heat and sanitation</h2>"
         + checklist([
             "Pick one warm room. Layers, hats, and sleeping bags. Never use a camp stove, grill, or generator indoors.",
-            "Bucket toilet: line a 5 gallon bucket with two bags, add a scoop of cat litter after each use, and store sealed bags outside until pickup returns.",
+            "Two-bucket toilet when the water or sewer is out: one bucket for pee and one for poo, lids on, and a scoop of sawdust, shredded paper, or similar on the poo bucket after each use. Do not flush until a local official says it is OK. Wait for disposal instructions. (Island County and Clallam County twin-bucket pamphlets.)",
             "Fridge about 4 hours and a full freezer about 48 hours if the door stays closed (FoodSafety.gov). Shelf-stable food last.",
         ])
     )

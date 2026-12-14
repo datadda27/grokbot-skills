@@ -9,7 +9,9 @@ gen.py computes the readiness score (earned over every applicable point, so answ
 Basics, household.prepLevel "basics", is scored against 3 days so the Page does not ask for 14),
 setup progress, points waiting, tier, top gaps (gains in stated-weight points), the two-week calculator, and days until each
 best-by date, the at-a-glance cards and this week's steps (v1.2.3), the Check these list from `checks` and the food split note (v1.3.0, display only;
-scoring is v1 and unchanged), drops any item marked private, and refuses private keys (medicine details, firearms, cash amounts)."""
+scoring is v1 and unchanged), drops any item marked private, and refuses private keys (medicine details, firearms, cash amounts).
+The medicines category (id meds, whatever its label) still counts in the score. It is omitted from the Page:
+the supply row, the stretch line, gaps, and the next-goal list."""
 import json, os, sys, datetime
 
 HERE = os.path.dirname(os.path.abspath(__file__))
@@ -23,6 +25,8 @@ TIERS = [("start", "Getting started"), ("72h", "72 hours"), ("2w", "2 weeks")]
 UNKNOWN_DAYS = "not counted"
 STRETCH_DAYS = 30  # optional 30-day stretch: shown only when the owner asked for it ("30d" in targets.optionalTiers); never scored, never a tier
 CORE = ["water", "food", "meds", "sanitation"]
+# meds stays in the score and in CORE. It is never named on the Page (v1.3.5).
+MEDS_ID = "meds"
 # v1.3.0 display windows (Check these). They never change the score.
 TESTED_EXPIRY_DAYS = {"power": 365, "comms": 90, "firstaid": 182}  # the medical device uses the maker's interval (bot lists it)
 STALE_AFTER_DAYS = 182
@@ -52,6 +56,36 @@ def check_private(o, path="$"):
 # medicines, firearms, device details, shopping, alerts, or anything computed.
 FAMILY_PLAN_KEYS = ["contacts", "outOfAreaContact", "meetingPlaces", "utilities", "evacuation", "petFriendlyPlace",
                     "shelterSpot", "alertSignup", "evacZoneSource", "awayFromHome"]
+
+
+def hide_medicines_on_page(d):
+    """Drop the medicines category from the Page file after the score is computed.
+    The score, tier, and points waiting already include it. The label may be Medicines,
+    Daily-use items, or anything else. Matching is by id, not by the words."""
+    labels = set()
+    kept = []
+    for c in d.get("categories") or []:
+        if c.get("id") == MEDS_ID:
+            if c.get("label"):
+                labels.add(c["label"])
+            continue
+        kept.append(c)
+    d["categories"] = kept
+    d["expiring"] = [e for e in d.get("expiring") or [] if e.get("category") != MEDS_ID]
+    comp = d.get("computed") or {}
+
+    def named(text):
+        return any(text == lab or (lab and text.startswith(lab + " ")) for lab in labels)
+
+    comp["gaps"] = [g for g in comp.get("gaps") or [] if g.get("id") != MEDS_ID and not named(g.get("label") or "")]
+    comp["uncounted"] = [u for u in comp.get("uncounted") or [] if not named(u.get("label") or "")]
+    comp["nextTierNeeds"] = [s for s in comp.get("nextTierNeeds") or [] if not named(s)]
+    comp["nextTierRows"] = [r for r in comp.get("nextTierRows") or [] if not named(r.get("title") or "")]
+    stretch = comp.get("stretch")
+    if stretch:
+        stretch = [s for s in stretch if not named(s)]
+        comp["stretch"] = stretch or None
+    return d
 
 
 def family_data(d):
@@ -194,7 +228,8 @@ def compute(d):
 
     gaps, waiting = [], []
     for r in rows:
-        if not r[4]:
+        if not r[4] or r[7] == MEDS_ID:
+            # meds is already in the score above. It is not named in the gap list.
             continue
         if r[3] is None:
             waiting.append({"label": r[0], "group": r[1], "have": r[5], "need": r[6], "gain": pts(r[2]), "id": r[7], "waiting": True})
@@ -206,7 +241,10 @@ def compute(d):
     gaps.sort(key=lambda g: (-g["gain"], order.get(g["group"], 3)))
     waiting.sort(key=lambda g: (-g["gain"], order.get(g["group"], 3)))
     top = (gaps + waiting)[:3]
-    uncounted = [{"label": r[0], "points": pts(r[2])} for r in rows if r[4] and r[3] is None]
+    # Points waiting include medicines. The name is left off the list the Page shows.
+    uncounted_rows = [r for r in rows if r[4] and r[3] is None]
+    points_waiting = sum(pts(r[2]) for r in uncounted_rows)
+    uncounted = [{"label": r[0], "points": pts(r[2])} for r in uncounted_rows if r[7] != MEDS_ID]
 
     ls = {x["id"]: x["status"] for x in d["lifeSafety"]}
     basics_done = all(ls.get(k) in ("done", "na") for k in ("smoke", "co", "alerts"))
@@ -226,12 +264,12 @@ def compute(d):
             tier = 2
     needs = []
     if tier == 0:
-        needs += ["%s to 3 days" % cats[k]["label"] for k in CORE if cats.get(k) and (cats[k]["days"] is None or cats[k]["days"] < 3)]
+        needs += ["%s to 3 days" % cats[k]["label"] for k in CORE if k != MEDS_ID and cats.get(k) and (cats[k]["days"] is None or cats[k]["days"] < 3)]
         needs += [x["label"] for x in d["lifeSafety"] if x["id"] in ("smoke", "co", "alerts") and x["status"] not in ("done", "na")]
         if not device_ok:
             needs.append("Power-dependent device backup plan")
     elif tier == 1 and prep != "basics":
-        needs += ["%s to 14 days" % cats[k]["label"] for k in CORE if cats[k]["days"] < 14]
+        needs += ["%s to 14 days" % cats[k]["label"] for k in CORE if k != MEDS_ID and cats[k]["days"] < 14]
         for c in others:
             if c["kind"] == "checklist":
                 if c["itemsDone"] is None or not c["itemsTotal"]:
@@ -243,7 +281,7 @@ def compute(d):
     stretch = None
     if prep in ("serious", "allin") or "30d" in d["targets"].get("optionalTiers", []):
         stretch = ["%s %s of %d days" % (cats[k]["label"], UNKNOWN_DAYS if cats[k]["days"] is None else "%g" % cats[k]["days"], STRETCH_DAYS)
-                   for k in CORE if cats.get(k)]
+                   for k in CORE if k != MEDS_ID and cats.get(k)]
 
     byid = {r[7]: r for r in rows}
 
@@ -260,6 +298,8 @@ def compute(d):
     next_rows = []
     if tier == 0:
         for k in CORE:
+            if k == MEDS_ID:
+                continue
             c = cats.get(k)
             if c and (c["days"] is None or c["days"] < 3):
                 have = "not counted" if c["days"] is None else "%g" % c["days"]
@@ -272,6 +312,8 @@ def compute(d):
                                       sum(x["points"] - earned_of(x["id"]) for x in d["lifeSafety"] if x["id"] == "device")))
     elif tier == 1 and prep != "basics":
         for k in CORE:
+            if k == MEDS_ID:
+                continue
             c = cats[k]
             if c["days"] < 14:
                 next_rows.append(need_row(c["label"], "%g to 14 days" % c["days"], c["weight"] * min(14 / target, 1) - earned_of(k)))
@@ -431,7 +473,7 @@ def compute(d):
     return {
         "score": score, "earned": r1(earned), "counted": r1(counted), "applicable": r1(applicable),
         "coverage": round(coverage, 2), "setupPct": round(100 * coverage), "provisional": provisional,
-        "pointsWaiting": sum(u["points"] for u in uncounted),
+        "pointsWaiting": points_waiting,
         "tierIndex": tier, "tierId": TIERS[tier][0],
         "tierLabel": TIERS[tier][1] + (" (provisional)" if core_uncounted else ""),
         "nextTierLabel": TIERS[tier + 1][1] if tier + 1 < len(TIERS) else "",
@@ -521,6 +563,7 @@ def main(argv):
         print(json.dumps({k: c[k] for k in ("score", "setupPct", "pointsWaiting", "tierLabel", "nextTierLabel",
                                              "nextTierNeeds", "stretch", "gaps", "taskGain")}, indent=1))
         return
+    hide_medicines_on_page(d)
     t = open(tpl_p, encoding="utf-8").read()
     if MARK not in t:
         fail("template is missing the line: " + MARK, 3)

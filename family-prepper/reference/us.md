@@ -1,10 +1,10 @@
 # Country pack: United States
 
-Version: Prepper v1.3.4 (2026-12-02)
+Version: Prepper v1.3.5 (2026-12-14)
 
 Every number the bot quotes to a US household comes from this file, with its link. If a number is not here, the bot looks it up on an official page and cites it, or says UNKNOWN. Another country gets its own file (for example `uk.md`) with the same headings, so the method never changes when a country is added.
 
-Checked against the live pages on 2026-10-26; rows added in v1.3.0 checked 2026-11-14; rows added in v1.3.2 checked 2026-11-18; rows added in v1.3.4 checked 2026-12-02.
+Checked against the live pages on 2026-10-26; rows added in v1.3.0 checked 2026-11-14; rows added in v1.3.2 checked 2026-11-18; rows added in v1.3.4 checked 2026-12-02; rows added in v1.3.5 checked 2026-12-14.
 
 ## Official sources (the only ones the bot leans on)
 | Topic | Source | Link |
@@ -52,6 +52,27 @@ Checked against the live pages on 2026-10-26; rows added in v1.3.0 checked 2026-
 | Fire extinguisher use | U.S. Fire Administration | https://www.usfa.fema.gov/prevention/home-fires/prepare-for-fire/fire-extinguishers/ |
 | Home fire extinguishers | NFPA | https://www.nfpa.org/en/education-and-research/home-fire-safety/home-fire-extinguishers |
 | No Show Alert (optional, free plan) | Life360 | https://www.life360.com/en-us/location-sharing |
+| Two-bucket emergency toilet | Island County, Washington | https://www.islandcountywa.gov/DocumentCenter/View/12811/Twin-Bucket-Pamphlet-2025pdf |
+| Two-bucket emergency toilet | Clallam County, Washington | https://www.clallamcountywa.gov/DocumentCenter/View/3435/Emergency-Toilets-if-You-Are-on-Sanitary-Sewer-PDF |
+| Single lined pail (not the two-bucket steps) | King County, Washington | https://kingcounty.gov/en/dept/dph/health-safety/safety-injury-prevention/emergency-preparedness/personal-preparedness/emergency-toilets |
+| Text first, keep calls short | FCC and FEMA | https://www.fcc.gov/emergency |
+| Downed power lines and wet electrical equipment | CDC | https://www.cdc.gov/natural-disasters/response/what-to-do-protect-yourself-from-electrical-hazards.html |
+| Chain saw cleanup | CDC | https://www.cdc.gov/natural-disasters/safety/chain-saw-safety.html |
+| Cooking fire safety | U.S. Fire Administration | https://www.usfa.fema.gov/prevention/home-fires/prevent-fires/cooking/ |
+| Cooking fire, do not move the pan | U.S. Fire Administration | https://www.usfa.fema.gov/gallery/pictographs/pictograph34.html |
+| Lithium-ion battery safety | U.S. Fire Administration | https://www.usfa.fema.gov/prevention/home-fires/prevent-fires/batteries/ |
+| Lithium-ion battery charging and failure signs | U.S. Fire Administration | https://www.usfa.fema.gov/blog/lithium-ion-batteries/ |
+| Lithium-ion charger, wall outlet | U.S. Fire Administration | https://www.usfa.fema.gov/downloads/pdf/publications/lithium-ion-battery-safety-handout.pdf |
+| Box fan air cleaner | EPA | https://www.epa.gov/emergencies-iaq/diy-air-cleaners |
+| Private well after a flood | CDC | https://www.cdc.gov/water-emergency/about/how-to-disinfect-wells-after-an-emergency.html |
+| Private well testing | CDC | https://www.cdc.gov/drinking-water/safety/guidelines-for-testing-well-water.html |
+| Private well after a flood | EPA | https://www.epa.gov/privatewells/what-do-your-private-well-after-flood |
+| Private well after a flood (sheet) | EPA | https://www.epa.gov/sites/default/files/2015-05/documents/epa816f05021.pdf |
+| Private well, test once a year | EPA | https://www.epa.gov/privatewells/protect-your-homes-water |
+| Off-grid text radios, optional | Meshtastic | https://meshtastic.org/docs/faq/ |
+| Fuel availability map, optional | GasBuddy | https://tracker.gasbuddy.com/ |
+| Fuel tracker during an emergency | GasBuddy | https://www.gasbuddy.com/go/fuel-availability-tracker |
+| When the fuel tracker turns on | GasBuddy | https://www.gasbuddy.com/go/hurricane-preparedness-gas |
 | Heat | Ready.gov Extreme Heat | https://www.ready.gov/heat |
 | Documents and money | Ready.gov Financial Preparedness (EFFAK) | https://www.ready.gov/financial-preparedness |
 | Calorie planning figure | FDA | https://www.fda.gov/food/nutrition-facts-label/calories-nutrition-facts-label |
@@ -183,6 +204,80 @@ Owning one is the starter-list line (Ready.gov Kit). These are the use rules. Ad
 - If a person has hypothermia or frostbite: get medical care as soon as possible, get them into a warm room or shelter, remove wet clothing, and warm them under dry layers of blankets and clothing. Hypothermia is more serious and needs emergency medical care. Frostbite should be checked by a health care provider. These steps do not replace medical care.
 - When there are frostbite signs, no hypothermia signs, and immediate medical care is not available: get the person into a warm room as soon as possible. Do not walk on frostbitten feet or toes unless there is no other way. Do not rub or massage the area, including with snow. Put the frostbitten areas in warm, not hot, water. The water should feel comfortable on skin that is not frostbitten. If warm water is not available, warm the area with body heat, for example an armpit for frostbitten fingers. Do not use a heating pad, electric blanket, heat lamp, stove, fireplace, or radiator. Numb skin can burn.
 - The current CDC page does not say to warm the chest, neck, head, and groin first. Do not add that step.
+
+**Emergency toilet, two buckets** (Island County Public Health, Twin-Bucket Pamphlet 2025; Clallam County emergency toilets pamphlet. Checked 2026-12-14)
+Use this when the water is out or the sewer may be broken. It is for after a disaster, not for everyday use.
+- Do not flush a toilet until a local official says it is OK. A break can be under the house, at the street, or farther down the line, and it can be hard to see.
+- Get two plastic buckets, about 3.5 to 5 gallons. Add one more bucket per person if you need the space. Each bucket needs a lid that closes tightly. One toilet seat that fits a bucket can move from one bucket to the other.
+- Mark one bucket pee and the other poo (or urine and feces). Try not to mix them. Separating them cuts odor and makes each bucket easier to handle. The pamphlets say urine has almost no health risk, and the poo bucket holds most of the germs.
+- Put the buckets in a private spot, with the carbon cover and a scoop nearby. After each use, take the seat off and put the lid on.
+- Toilet paper goes in the poo bucket. After using the poo bucket, add carbon material: finely shredded paper, small pieces of newspaper, sawdust, wood chips, dried leaves, peat moss, forest litter, or coir fiber. About a gallon bag a day is the pamphlets' planning figure. This cover is for moisture and odor while you wait. Do not put that carbon material into a septic system.
+- Store the buckets and wait for storage and disposal instructions from fire, law, emergency management, or sanitation officials.
+- King County's emergency toilet page describes lining one toilet or one 5-gallon pail with two bags (https://kingcounty.gov/en/dept/dph/health-safety/safety-injury-prevention/emergency-preparedness/personal-preparedness/emergency-toilets). That is a different setup, so these steps follow the two-bucket pamphlets above.
+
+**Text first, keep calls short** (FCC and FEMA, checked 2026-12-14)
+- For a non-emergency, try a text. Text messages to other phones may go through when a call does not. There can be a delay when the network is busy. (FCC and FEMA, https://www.fcc.gov/emergency)
+- Limit non-emergency calls so the network stays open for emergency communications. If you do need to call, keep it brief and say only what is vital to family or to emergency personnel. A short call also saves phone battery. (FCC and FEMA)
+- Call 911 only for an emergency.
+
+**Downed power lines and wet electrical equipment** (CDC, checked 2026-12-14)
+- Never touch a fallen power line. Call the power company to report it.
+- Do not drive through standing water if downed power lines are in the water.
+- If a power line falls on your car while you are driving, stay inside and keep driving away from the line. If the engine stalls, do not turn off the ignition. Warn people not to touch the car or the line. Ask someone to call the utility and emergency services. Only emergency personnel should approach the vehicle.
+- If electrical circuits or equipment got wet, or are in or near water, turn off the power at the main breaker or fuse on the service panel. Do not enter standing water to reach that switch. Call an electrician to turn it off.
+- Never turn power on or off yourself, and never use an electric tool or appliance, while standing in water.
+- Do not turn the power back on until a qualified electrician has inspected the equipment. Equipment and appliances must be completely dry before they go back into service.
+- If you think someone was shocked, do not touch them. They may still be on the electrical source. Call 911.
+
+**Chain saw cleanup** (CDC, checked 2026-12-14)
+- It is best to have a chain saw operator who has training and experience in safe use and in cutting.
+- Before you start: follow the manufacturer's manual. Wear a hard hat, safety glasses, hearing protection, heavy work gloves, cut-resistant legwear (chain saw chaps) from the waist to the top of the foot, and boots that cover the ankle.
+- Check the area for hazards such as nails or cables, in the wood or in debris around the tree or limb.
+- Avoid contact with power lines until the lines are verified as de-energized.
+- Keep other people at least 2 tree lengths (at least 150 feet) away from anyone felling a tree, and at least 30 feet away from anyone removing limbs or a fallen tree.
+- Cut at waist level or below. Clear cut wood as you go, and keep an escape path.
+- Take extra care with a bent or twisted branch (a spring pole). If it lets go suddenly it can strike the person cutting or someone nearby. The CDC page describes shaving the underside slowly. Do not teach felling from this method. Point to the CDC page and to someone trained.
+
+**Cooking fires** (U.S. Fire Administration, checked 2026-12-14)
+- USFA says cooking is the leading cause of home fires and home fire injuries. The leading factor in nonconfined home cooking fires was unattended equipment.
+- Stand by your pan. If you leave the kitchen, turn the burner off.
+- Watch what you are cooking. If you see smoke, or the grease starts to boil, turn the burner off.
+- Turn pot handles toward the back of the stove so no one can bump them or pull them over.
+- Keep a pan lid or a baking sheet nearby. Use it to cover the pan if it catches fire.
+- If a small grease fire starts in a pan: slide the lid on, turn off the burner, and do not move the pan. Leave the lid on until the pan has cooled, so the fire does not restart. (USFA pictograph)
+
+**Lithium-ion batteries** (U.S. Fire Administration, checked 2026-12-14)
+- Store them at room temperature when you can. Do not charge them below 32°F (0°C) or above 105°F (40°C). (USFA battery page; USFA cites an NFPA sheet for that temperature range.)
+- Charge on a solid, flat surface. Do not charge in direct sunlight. Do not leave a device charging unattended when you can help it. (USFA, October 13, 2026)
+- Stop using a battery that is smoking, hissing, punctured, or swollen. Also stop if you notice an odor, a change in color, too much heat, a change in shape, leaking, or odd noises. (USFA blog and USFA battery page)
+- Plug the charger into a wall outlet. Do not plug it into an extension cord or a multiplug adapter. Use the charger that came with the device. (USFA handout)
+- Do not put lithium-ion batteries in the trash. Recycle them at a local battery collection site. (USFA)
+
+**Box fan air cleaner** (EPA, checked 2026-12-14)
+For smoke or dust that has gotten indoors. EPA says a commercial air cleaner with a known clean air delivery rate is preferred, because that number says what size room it can serve. A do-it-yourself unit is an option when that is not available or not affordable.
+- Simple build: one 20 by 20 inch box fan and one furnace filter of the same face size, 1 to 4 inches thick. EPA suggests MERV 13 or higher. Use a fan made in 2012 or later with a UL or ETL mark. Older fans may pose a fire risk. If an older fan is all you have, do not leave it unattended and do not use it while sleeping.
+- Point the arrows on the filter with the airflow, pleats vertical. Air goes through the filter first, then into the fan. Fasten the filter with duct tape, clamps, or bungee cords. Leave no gaps, so air cannot go around the filter.
+- A cardboard shroud over the outside corners of the front of the fan, with a round opening over the blades, pulls air through the fan more efficiently. EPA's page shows how to cut it.
+- Follow the fan maker's instructions, including not using an extension cord and not using a damaged fan. Keep working smoke alarms in the home.
+- Change the filter when it looks dirty or starts to smell. During heavy smoke, that can be every few days. Have a spare.
+
+**Private well after a flood** (CDC and EPA, checked 2026-12-14)
+Only for a household that says it is on a private well. See the method for `household.privateWell`. Not for homes on a public water system.
+- After a disaster, drink bottled water until you are sure the well water is free of contaminants. If the well may be flooded or contaminated, do not drink it. (CDC)
+- If the water smells like fuel or chemicals, or a fuel, pesticide, or chemical release is likely nearby, call the local health department. Boiling or disinfection will not make that water safe. Use bottled water until you know it is safe. (CDC)
+- Have a well or pump contractor disinfect the well. CDC says this is because the work can be hazardous. EPA's flood sheet says drilled, driven, or bored wells are best disinfected by a well or pump contractor. Contact the local or state health department or the extension agent for advice for your area. Do not copy a bleach dose into the plan. The amounts depend on the well, and they live on the CDC page.
+- Until the water has been tested, boil it (a rolling boil for 1 minute) or use another safe source. Wait at least 7 to 10 days after disinfection, then have the water sampled. Testing cannot be done until the chlorine is flushed out. (CDC) EPA's flood sheet also says to have the water tested for bacteria 7 to 10 days after disinfection.
+- Test a private well at least once a year for total coliform bacteria, nitrates, total dissolved solids, and pH. Use a state-certified lab. The local health department can help with the list and with reading the results. (CDC testing guidelines; EPA, Protect Your Home's Water)
+
+**Meshtastic (optional)** (Meshtastic FAQ, checked 2026-12-14)
+- Meshtastic says it can be used by people who do not have a radio license, and also by licensed ham operators. Ham mode is separate. It raises power limits and it turns encryption off, and it needs a license. Ordinary use does not.
+- It is off-grid text: small radios pass messages to each other without cell service. Phones and the out-of-area text stay the main plan. This is a backup, after FRS, GMRS, and ham, and only at Serious or All in unless the owner asks.
+- The bot does not pick a radio, sign anyone up, or add it to the score. Link https://meshtastic.org/docs/faq/ and https://meshtastic.org/ .
+
+**GasBuddy fuel tracker (optional)** (GasBuddy, checked 2026-12-14)
+- In an emergency, GasBuddy says it will activate its Fuel Availability Tracker so drivers can look for stations with and without fuel. (https://www.gasbuddy.com/go/hurricane-preparedness-gas)
+- The map is at https://tracker.gasbuddy.com/ . It labels stations people have reported, including Has Fuel and Power. Reports are crowdsourced. A mark is not a promise that fuel is there when you arrive. (https://www.gasbuddy.com/go/fuel-availability-tracker)
+- Neutral mention only. No affiliate link, no referral link, and the bot does not sign anyone up. The half-tank habit still comes first.
 
 ## Calculator (household targets)
 Inputs: adults (14 and older), children by age band, pets, hot climate (yes/no).

@@ -1,11 +1,11 @@
 # Module: After a disaster
 
-Version: Prepper v1.3.2 (2026-11-18). Always on; used when a federal declaration (OpenFEMA) covers the county or the owner says something happened.
+Version: Prepper v1.3.5 (2026-12-14). Always on; used when a federal declaration (OpenFEMA) covers the county or the owner says something happened.
 
 Source: Ready.gov Recovering from Disaster (https://www.ready.gov/recovering-disaster).
 
 ## Steps (in this order)
-1. Safety first: family health and safety, then one step at a time. Follow local officials on when it's safe to return and what hazards to watch for.
+1. Safety first: family health and safety, then one step at a time. Follow local officials on when it's safe to return and what hazards to watch for. Stay away from downed power lines, and do not touch electrical equipment while standing in water (CDC; the `downed-lines` level step). Chain saw cleanup, for Serious and All in, is the `chain-saw` step. If `household.privateWell` is true, drink bottled water until the well is tested (the `well-water` step). If that field is missing, null, or false, do not bring the well step up.
 2. Photos and a list of damage before cleanup. Save every receipt for repairs and cleanup.
 3. Insurance: if you have it and have damage, file a claim with your insurer.
 4. Uninsured damage: contact the local emergency management agency and tell local officials what you need.

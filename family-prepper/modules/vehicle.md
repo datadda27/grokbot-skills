@@ -1,6 +1,6 @@
 # Module: Vehicle add-on (car kit, fuel, EV)
 
-Version: Prepper v1.3.2 (2026-11-18). Opt-in add-on, off by default, never scored. The bot offers it once, only after both kit tiers are started (the stay-home kit and the 72-hour carry kit). It is never part of the mainstream flow, the tiers, or the score. Neutral: no brands pushed. Model details come only from the maker's owner's manual; the bot links the manual and says UNKNOWN otherwise.
+Version: Prepper v1.3.5 (2026-12-14). Opt-in add-on, off by default, never scored. The bot offers it once, only after both kit tiers are started (the stay-home kit and the 72-hour carry kit). It is never part of the mainstream flow, the tiers, or the score. Neutral: no brands pushed. Model details come only from the maker's owner's manual; the bot links the manual and says UNKNOWN otherwise.
 
 ## Vehicle kit
 - A small kit that lives in the car: water, snacks, a flashlight, first aid, a phone charger, a blanket, and seasonal items (an ice scraper and warm layers in winter, extra water in summer). Ready.gov car safety: https://www.ready.gov/car
@@ -9,6 +9,7 @@ Version: Prepper v1.3.2 (2026-11-18). Opt-in add-on, off by default, never score
 ## Fuel: the half-tank rule
 - Keep at least a half tank of gas at all times, a full tank when evacuation seems likely. (Ready.gov Evacuation: https://www.ready.gov/evacuation)
 - This habit is also a standing habit in the method, at every level, even before this module is on. On a tight budget the step is "top off on the next normal trip", not a special trip.
+- Optional, Steady and up: in an emergency, GasBuddy turns on a Has Fuel map at https://tracker.gasbuddy.com/ . It shows stations people have reported with fuel and power. Reports are crowdsourced, not a promise that fuel is there. The bot names it once, with no affiliate or referral link, and never signs anyone up. The half-tank habit still comes first. See the `gasbuddy` level step.
 
 ## The car as a charger and short-term shelter
 - A running car can charge phones and give a warm or cool place for a short time.

@@ -1,4 +1,6 @@
-// Prepper dashboard template v1.3.2 (dashboard v2: Home, Family plan, Details). gen.py replaces the DATA line; this file holds no household text.
+// Prepper dashboard template v1.3.5 (dashboard v2: Home, Family plan, Details).
+// gen.py replaces the DATA line; this file holds no household text.
+// The medicines category (id meds) is not drawn. It still counts in the score. gen.py also omits it from the Page data.
 import {
   Callout, Checklist, Grid, LineChart, LinkCards, Page, Properties, Rows, Section, Segmented,
   Status, Steps, Table, TableOfContents, Text, useGrokTheme, useState,
@@ -60,6 +62,7 @@ type Dashboard = {
     prepLevel?: "basics" | "steady" | "serious" | "allin";
     marineMindset?: boolean;
     paperBinder?: boolean;
+    privateWell?: boolean | null;
     pets: { kind: string; name: string; waterGalPerDay: number | null; foodDays: number | null }[];
     climateHot: boolean;
   };
@@ -331,11 +334,13 @@ function categoryCard(t: GrokTheme, c: Card): ReactNode {
   );
 }
 
-// Every supply line, full width. Dashed meters are not counted yet: tell the bot and they add to the score.
+// Every supply line, full width, except medicines (id meds). That category still counts in the score.
+// Dashed meters are not counted yet: tell the bot and they add to the score.
 function supplyList(t: GrokTheme, cats: Category[], target: number): ReactNode {
+  const shown = cats.filter((x) => x.id !== "meds");
   return (
     <div style={{ display: "flex", flexDirection: "column" }}>
-      {cats.map((x, i) => {
+      {shown.map((x, i) => {
         const counted = x.kind === "days" ? x.days !== null : x.itemsDone !== null && !!x.itemsTotal;
         const ratio = !counted ? 0 : x.kind === "days" ? Math.min((x.days ?? 0) / target, 1)
           : Math.min((x.itemsDone ?? 0) / (x.itemsTotal || 1), 1);

@@ -1,6 +1,6 @@
 # Module: Hazard modes
 
-Version: Prepper v1.3.4 (2026-12-02). Turned on per hazard from the county's FEMA National Risk Index (NRI) ratings, never from guesses. The bot suggests modes for hazards rated Relatively High or Very High; the owner confirms.
+Version: Prepper v1.3.5 (2026-12-14). Turned on per hazard from the county's FEMA National Risk Index (NRI) ratings, never from guesses. The bot suggests modes for hazards rated Relatively High or Very High; the owner confirms.
 
 Each mode adds a short checklist to the Page, a seasonal reminder, and the "Do now" lines the threat watch uses when that hazard's NWS watch or warning arrives. All steps are from the linked Ready.gov page.
 
@@ -44,7 +44,7 @@ Do now (warning): if you are in a mandatory evacuation zone and officials say ev
 Before:
 - Create a fire-resistant zone at least 30 feet around the home, free of leaves, debris, and flammable materials.
 - Have a garden hose long enough to reach any area of the home.
-- Set up one room you can close off from outside air, with a portable air cleaner, for smoke days. The dashboard shows Open-Meteo air quality; official AQI is at https://www.airnow.gov/.
+- Set up one room you can close off from outside air, with a portable air cleaner, for smoke days. The dashboard shows Open-Meteo air quality; official AQI is at https://www.airnow.gov/. Optional, Steady and up: a box fan and a MERV 13 filter, from EPA (the `box-fan-filter` level step). A commercial cleaner with a known clean-air rate is preferred when the household has one.
 - Know the school and work evacuation plans.
 - Optional, in areas that get NWS Red Flag Warnings: the free Watch Duty app (https://www.watchduty.org/), a nonprofit app for wildfire alerts, evacuation zones, and air quality on one map. Name only the free version. NWS and local emergency alerts stay the primary source; the bot never builds its own fire map.
 Do now (warning or evacuation order): leave when told to; take the go-bags (if packed) and pets; on smoke days stay in the clean-air room and follow official air quality guidance.

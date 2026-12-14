@@ -472,7 +472,7 @@
     },
     {
       "name": "Jordan",
-      "role": "Medicines and first aid lead",
+      "role": "First aid lead",
       "relation": "Partner",
       "town": "Exampleville",
       "needs": null,
@@ -710,7 +710,7 @@
         "Phones, wallet, keys, shoes"
       ],
       "fifteen": [
-        "Medicines and glasses",
+        "Glasses",
         "Documents bag",
         "Pet go kit",
         "Text Aunt Pat where you're going"
